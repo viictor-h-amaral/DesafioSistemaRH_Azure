@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DesafioSistemaRh.AFunctions/DesafioSistemaRh.AFunctions.csproj" />
+  <Project Path="DesafioSistemaRh.Core/DesafioSistemaRh.Core.csproj" />
+  <Project Path="DesafioSistemaRh.Infrastructure/DesafioSistemaRh.Infrastructure.csproj" />
+</Solution>
